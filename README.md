@@ -34,6 +34,7 @@ Ports can be changed in the root `.env`.
 ```bash
 cp .env.example .env                    # Docker Compose variables
 cp backend/.env.example backend/.env    # Laravel variables
+cp frontend/.env.example frontend/.env  # Vite variables (public!)
 docker compose up -d
 docker compose exec -u www-data app composer install
 docker compose exec -u www-data app php artisan key:generate
